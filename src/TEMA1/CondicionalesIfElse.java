@@ -31,7 +31,7 @@ public class CondicionalesIfElse {
 		System.out.println("Uno de los numeros es multiplo del tro");
 		} else {	//si no toma el valor true
 			System.out.println("Ninguno de los números es múltiplo del otro");
-			
+			 
 		
 		}
 		teclado.close();

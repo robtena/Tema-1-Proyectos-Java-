@@ -8,7 +8,7 @@ public class ParImparBoolean {
 		// TODO Auto-generated method stub
 		
 		Scanner teclado=new Scanner(System.in);
-		
+		 
 		int numero;
 		boolean EsPar;
 		

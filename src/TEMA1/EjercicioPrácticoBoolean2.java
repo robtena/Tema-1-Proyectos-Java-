@@ -6,7 +6,7 @@ public class EjercicioPrácticoBoolean2 {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-
+ 
 		//Ejercicio: Pedir 2 numeros al usuario por teclado y devolver true si uno es múltiplo del otro.
 		
 		int num1, num2; 

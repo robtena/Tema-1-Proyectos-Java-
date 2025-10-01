@@ -8,7 +8,7 @@ public class PracticaBooleanoIfElseEjercicio1Casa {
 		/*Ejercicio 1: El Gerente Cauteloso
 		Imagina que eres el gerente de tu antigua tienda y quieres decidir si un cliente puede comprar un casco.
 		La regla es simple: solo puede comprar si tiene dinero y si el casco está en stock.*/
-		
+		 
 		boolean tieneDinero=true;
 		boolean cascoEnStock=false;
 		if (tieneDinero && cascoEnStock) {

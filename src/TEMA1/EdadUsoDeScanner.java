@@ -5,7 +5,7 @@ public class EdadUsoDeScanner {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		Scanner teclado=new Scanner(System.in); //Con estas órdenes le estoy diciendo al programa que voy a introducir datos por el teclado
-		
+		 
 		
 		int edad, anio; //declaro 2 variables de tipo integer edad y año
 		

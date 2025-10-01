@@ -6,7 +6,7 @@ public class EjercicioPrácticoIfElseClase {
 		// TODO Auto-generated method stub
 
 		/* Pedir 2 números al usuario e indicar cuál es mayor*/
-		
+		 
 		Scanner sc=new Scanner (System.in); //
 		
 		int num1,num2;

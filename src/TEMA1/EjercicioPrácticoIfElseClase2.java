@@ -3,7 +3,7 @@ package TEMA1;
 import java.util.Scanner;
 
 public class EjercicioPrácticoIfElseClase2 {
-
+ 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 

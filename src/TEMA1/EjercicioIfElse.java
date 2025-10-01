@@ -4,7 +4,7 @@ public class EjercicioIfElse {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		
+		 
 		//Se le va a pedir al usuario un nº entero y tenemos que decir cuantas cifras tiene (Ej:El nº tiene una cifra...//
 		
 		Scanner sc=new Scanner (System.in) ;//Aquí sustituimos teclado por sc(scan)

@@ -7,7 +7,7 @@ import java.util.Scanner;
 			// TODO Auto-generated method stub
 
 			/*EJERCICIO PARA EL LUNES 29 DE SEPTIEMBRE.
-
+ 
 	Se organiza un viaje de finde curso y se quiere saber cuánto pagará cada alumno y cuánto se le tiene
 	que pagar a la compañía. La forma de cobrar es la siguiente:
 

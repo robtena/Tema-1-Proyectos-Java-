@@ -4,7 +4,7 @@ public class EjercicioPrácticaBoolean1 {
 	
 	//Ejercicio: Pedir 2 nº enteros al usuario por teclado
 	//true: si los dos nº son distintos o si, al menos uno, es cero.
-	
+	  
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		

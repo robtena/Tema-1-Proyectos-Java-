@@ -8,7 +8,7 @@ public class PracticaBooleanoIfElseyNegLógica {
 		/*Ejercicio 2: El Reponedor Precavido:
 		Eres el encargado de reponer las existencias. Hay un producto, unos guantes,
 		 que se compran solo si el precio de compra no es muy alto y además hay poca cantidad en el almacén.*/
-		
+		 
 		boolean precioEsAlto=false;
 		boolean hayPocoStock=true;
 		if (!precioEsAlto&&hayPocoStock) { /*MPORTANTE ==> En Java, el signo de exclamación ! es el operador de negación lógica.
