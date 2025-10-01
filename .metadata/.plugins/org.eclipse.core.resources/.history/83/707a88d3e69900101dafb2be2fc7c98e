@@ -1,0 +1,10 @@
+package TEMA1;
+
+public class EjercicioIfElse {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
