@@ -3,7 +3,7 @@ package Apuntes;
 import java.util.Scanner;
 
 public class SwitchYield {
-
+ 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 

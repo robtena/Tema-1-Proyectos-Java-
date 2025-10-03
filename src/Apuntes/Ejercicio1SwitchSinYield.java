@@ -1,7 +1,7 @@
 package Apuntes;
 
 import java.util.Scanner;
-
+ 
 public class Ejercicio1SwitchSinYield {
 
 	

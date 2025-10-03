@@ -18,7 +18,7 @@ public class Ejercicio1SwitchYield {
 			Scanner sc = new Scanner(System.in);
 				System.out.println("Dime tu nota");
 				int nota = sc.nextInt();
-				String result = switch (nota) {
+			 	String result = switch (nota) {
 				case 0,1,2,3,4 -> {
 					System.out.println("La nota es: "); 
 					yield "Insuficiente"; /*Aquí se usa "yield en cada línea de código porque se escribe + de 1 línea de instrucción*/
